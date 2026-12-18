@@ -9,9 +9,21 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@hookform/resolvers": "^7.0.13",
+    "@tanstack/react-query": "^5.108.7",
+    "axios": "^1.22.0",
+    "konva": "^10.14.0",
+    "lucide-react": "^1.90.0",
     "next": "16.5.0",
+    "next-auth": "^5.0.0-beta.32",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "react-hook-form": "^7.93.0",
+    "react-konva": "^19.3.2",
+    "tanstack": "^2.0.3",
+    "use-image": "^1.1.4",
+    "zod": "^4.6.7",
+    "zustand": "^5.1.0"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
